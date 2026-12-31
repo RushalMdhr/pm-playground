@@ -29,6 +29,8 @@ assert.equal(
   originalNote,
   "Decryption should recover the original note",
 );
+// plain_text -> encode -> encrypt -> cipher_text
+// cipher_text -> decrypt -> decode -> plain text
 console.log("Assertion passed: decryption matches the original note.");
 
 // Tamper with one ciphertext byte in a copy; keep the valid ciphertext intact.
