@@ -35,6 +35,7 @@ assert.ok(originalContents.length > 0, "The sample file must not be empty");
 // Change one bit in one byte of a copy; the original sample file stays unchanged.
 const modifiedContents = Uint8Array.from(originalContents);
 modifiedContents[0] ^= 0x01;
+// 1001 0011 ^ 0000 0001
 console.log("Modified Content ", modifiedContents)
 
 const originalHashBytes = hashBytes(originalContents);
